@@ -1,0 +1,12 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "SqlConnectionString": "@Microsoft.KeyVault(SecretUri=)",
+    "AzureWebJobsFeatureFlags": "EnableHttpProxying",
+    "APPINSIGHTS_INSTRUMENTATIONKEY": "6f2c0d5e-2b32-45a3-9f43-3072f10c00ed",
+    "ASPNETCORE_ENVIRONMENT": "Development"
+  }
+}
+

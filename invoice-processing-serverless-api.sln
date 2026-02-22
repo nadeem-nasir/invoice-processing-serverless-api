@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33829.357
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{058EAC03-0202-48C2-81EF-6797E6FD26D9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{84A1B6AF-C491-44D4-BDD3-C4AA60DFA1C0}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "deploy", "deploy", "{3654756A-645F-4B5D-827E-5115C3558652}"
+	ProjectSection(SolutionItems) = preProject
+		deploy\build.yaml = deploy\build.yaml
+		deploy\pipeline.yaml = deploy\pipeline.yaml
+		deploy\release.yaml = deploy\release.yaml
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "infra", "infra", "{E94C3008-90D1-4EC2-B263-7778AC00B8B0}"
+	ProjectSection(SolutionItems) = preProject
+		infra\mktg-showcase-invoice-processing-serverless-api-dev-deployment-scripts.ps1 = infra\mktg-showcase-invoice-processing-serverless-api-dev-deployment-scripts.ps1
+		infra\mktg-showcase-invoice-processing-serverless-api-main-dev.bicepparam = infra\mktg-showcase-invoice-processing-serverless-api-main-dev.bicepparam
+		infra\mktg-showcase-invoice-processing-serverless-api-main.bicep = infra\mktg-showcase-invoice-processing-serverless-api-main.bicep
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AzureFuncs.InvoiceProcessingServerlessAPI", "src\AzureFuncs.InvoiceProcessingServerlessAPI\AzureFuncs.InvoiceProcessingServerlessAPI.csproj", "{9FA87E71-B8C8-42A1-84D3-32263D4D1787}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "doc", "doc", "{8ED4E7CF-6658-4CD0-964F-AD2E93B0F0DE}"
+	ProjectSection(SolutionItems) = preProject
+		doc\README.md = doc\README.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "templates", "templates", "{9DACFE9F-A3BD-4441-9299-F19F4FCC80C5}"
+	ProjectSection(SolutionItems) = preProject
+		infra\templates\blob-services.bicep = infra\templates\blob-services.bicep
+		infra\templates\function-app-settings.bicep = infra\templates\function-app-settings.bicep
+		infra\templates\function-app.bicep = infra\templates\function-app.bicep
+		infra\templates\hosting-plan.bicep = infra\templates\hosting-plan.bicep
+		infra\templates\key-vault.bicep = infra\templates\key-vault.bicep
+		infra\templates\sql-database-single.bicep = infra\templates\sql-database-single.bicep
+		infra\templates\storage-account.bicep = infra\templates\storage-account.bicep
+		infra\templates\storage-accounts-role-assignments.bicep = infra\templates\storage-accounts-role-assignments.bicep
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9FA87E71-B8C8-42A1-84D3-32263D4D1787}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FA87E71-B8C8-42A1-84D3-32263D4D1787}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FA87E71-B8C8-42A1-84D3-32263D4D1787}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FA87E71-B8C8-42A1-84D3-32263D4D1787}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{9FA87E71-B8C8-42A1-84D3-32263D4D1787} = {84A1B6AF-C491-44D4-BDD3-C4AA60DFA1C0}
+		{9DACFE9F-A3BD-4441-9299-F19F4FCC80C5} = {E94C3008-90D1-4EC2-B263-7778AC00B8B0}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EBCB30FB-A1E5-42B3-84AD-5413D20433B5}
+	EndGlobalSection
+EndGlobal
